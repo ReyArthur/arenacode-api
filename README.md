@@ -39,7 +39,7 @@ A solução adota o padrão de **Persistência Poliglota**, separando a **Fonte 
                  | - competitions     |           | - ZSET ranking:*   |
                  | - participants     |  Rebuild  | - HASH part:meta:* |
                  | - submissions      +---------->| - LIST recent:*    |
-                 | - scores           | Auto/POST |   (AOF persistente)  |
+                 | - scores           | Auto/POST |  (AOF persistente) |
                  +--------------------+           +--------------------+
 ```
 
